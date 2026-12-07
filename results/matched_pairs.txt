@@ -1,0 +1,40 @@
+The number of matched atoms = 27
+RMSD = 1.84
+Structure Overlap = 27.00
+Fragment Score = 0.93
+Topology Score = 1.00
+The number of  CA  atoms of rosettafold2_model = 100
+The number of  CA  atoms of esmfold_model = 100
+The number of identical residues = 10
+The number of identical residues with Heuristics= 10
+
+MATCHED ATOM PAIRS BETWEEN:
+rosettafold2_model                                       esmfold_model
+Chain   ResNum       ResName        Atom        Chain     ResNum       ResName        Atom
+A         17           ALA           CA           A         18           SER           CA 
+A         19           TYR           CA           A         19           TYR           CA 
+A         20           GLY           CA           A         20           GLY           CA 
+A         21           SER           CA           A         21           SER           CA 
+A         23           ALA           CA           A         22           ALA           CA 
+A         24           ASP           CA           A         23           ALA           CA 
+A         25           ARG           CA           A         25           ARG           CA 
+A         28           ASP           CA           A         26           ASP           CA 
+A         30           ASP           CA           A         30           ASP           CA 
+A         31           PRO           CA           A         31           PRO           CA 
+A         32           ASP           CA           A         33           ARG           CA 
+A         33           ARG           CA           A         34           ALA           CA 
+A         34           ALA           CA           A         35           GLY           CA 
+A         35           GLY           CA           A         36           ARG           CA 
+A         36           ARG           CA           A         37           ARG           CA 
+A         37           ARG           CA           A         38           LEU           CA 
+A         38           LEU           CA           A         39           ARG           CA 
+A         39           ARG           CA           A         40           VAL           CA 
+A         40           VAL           CA           A         41           LEU           CA 
+A         41           LEU           CA           A         42           SER           CA 
+A         42           SER           CA           A         43           GLY           CA 
+A         43           GLY           CA           A         44           HIS           CA 
+A         44           HIS           CA           A         45           LEU           CA 
+A         45           LEU           CA           A         46           LEU           CA 
+A         46           LEU           CA           A         47           GLY           CA 
+A         83           ILE           CA           A         14           GLY           CA 
+A         84           PRO           CA           A         13           LEU           CA 
